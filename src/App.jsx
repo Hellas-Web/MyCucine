@@ -7,7 +7,7 @@ function App() {
 
   return (
     <div style={{ padding: 40, fontFamily: 'sans-serif' }}>
-      <h1>Hello Mycucine site1</h1>
+      <h1>Hello Mycucine site test</h1>
       <button onClick={() => setCount(count + 1)}>Clicked {count} times</button>
       <Card title="First card" />
     </div>
